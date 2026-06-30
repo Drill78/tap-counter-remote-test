@@ -1,6 +1,8 @@
-# Tap Counter
+# Seed Tap Garden
 
-A simple touch-friendly tap counter built with Vite, React, and TypeScript. The counter value is saved in `localStorage`, so it stays available after refreshing the page.
+Seed Tap Garden is a lightweight touch-friendly planting clicker game built with Vite, React, and TypeScript.
+
+Tap the current seed to grow it through several stages. When it matures, the plant joins your garden and unlocks in the Plant Dex. The game uses `localStorage` for all progress, including the current plant, tap progress, garden collection, discovered plants, total taps, and total matured plants.
 
 ## Run Locally
 
